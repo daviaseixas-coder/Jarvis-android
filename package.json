@@ -1,18 +1,20 @@
 {
   "name": "jarvis-mobile",
-  "version": "2.0.0",
+  "version": "2.2.0",
   "description": "JARVIS Mobile - Assistente pessoal híbrido para Android",
-  "main": "index.js",
   "scripts": {
-    "build": "echo 'Web assets ready in www/'",
-    "sync": "npx cap sync",
-    "open": "npx cap open android",
-    "android": "npx cap run android"
+    "capacitor:sync:after": "node setup.js"
   },
-  "keywords": ["jarvis", "assistant", "capacitor", "android"],
+  "keywords": [
+    "jarvis",
+    "capacitor",
+    "android"
+  ],
   "author": "daviaseixas-coder",
   "license": "MIT",
   "dependencies": {
+    "@capacitor-community/speech-recognition": "^6.0.0",
+    "@capacitor-community/text-to-speech": "^4.0.0",
     "@capacitor/android": "^6.2.0",
     "@capacitor/core": "^6.2.0"
   },
