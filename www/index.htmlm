@@ -1,0 +1,4 @@
+      - name: Preparar arquivos web
+        run: |
+          mkdir -p www
+          cp index.html www/index.html
