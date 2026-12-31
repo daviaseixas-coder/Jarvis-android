@@ -30,6 +30,11 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
 
+      - name: Preparar arquivos web
+        run: |
+          mkdir -p www
+          cp index.html www/index.html
+
       - name: Add Android platform
         run: npx cap add android
 
