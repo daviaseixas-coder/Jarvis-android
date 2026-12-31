@@ -1,0 +1,12 @@
+{
+  "appId": "com.jarvis.mobile",
+  "appName": "Jarvis Mobile",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {}
+}
