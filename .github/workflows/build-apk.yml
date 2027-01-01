@@ -40,6 +40,14 @@ jobs:
       - name: Sync Capacitor
         run: npx cap sync android
 
+      - name: Usar sempre a mesma chave de assinatura
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          test -n "$KEYSTORE_B64" || { echo "Falta o secret KEYSTORE_B64"; exit 1; }
+          D="${ANDROID_USER_HOME:-$HOME/.android}"; mkdir -p "$D"
+          echo "$KEYSTORE_B64" | base64 -d > "$D/debug.keystore"
+
       - name: Build Debug APK
         working-directory: android
         run: |
